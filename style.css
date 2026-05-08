@@ -47,7 +47,7 @@ section {
     max-width: 12vw;
 }
 
-button {
+#botao {
     display: block;
     margin: 10px 35vw;
     width: 30vw;
@@ -85,4 +85,162 @@ button {
     color: white;
     font-size: 30px;
     cursor: pointer;
+}
+
+@media screen and (max-width: 1200px) {
+    img {
+        max-height: 45vw;
+        display: block;
+        margin: 50px auto 20px auto;
+    }
+
+    #titulo {
+        font-size: 30px;
+        color: #FAAC19;
+        margin: 20px 30vw 70px 30vw;
+    }
+
+    section {
+        display: block;
+        margin: 30px 15vw;
+        margin-bottom: 30px;
+    }
+
+    #label1,
+    #label2 {
+        color: #06B0F0;
+        margin: 0 20px;
+        font-size: 20px;
+        font-weight: 500;
+    }
+
+    #min,
+    #max {
+        background-color: white;
+        padding: 15px 0;
+        font-size: 25px;
+        text-align: center;
+        border: none;
+        border-radius: 15px;
+        max-width: 25vw;
+    }
+
+    #botao {
+        display: block;
+        margin: 70px auto;
+        width: 40vw;
+        padding: 25px 18px;
+        border-radius: 10px;
+        background-color: #FAAC19;
+        font-size: 20px;
+        font-weight: bold;
+    }
+
+    #resultado {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        background: rgba(0, 0, 0);
+        color: #FAAC19;
+        font-size: 200px;
+        font-weight: bolder;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 10;
+        border-color: #FAAC19;
+        border: 2px;
+    }
+
+    #close {
+        position: absolute;
+        bottom: 30px;
+        right: 30px;
+        background: none;
+        border: none;
+        color: white;
+        font-size: 50px;
+        cursor: pointer;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    img {
+        max-height: 60vw;
+        display: block;
+        margin: 50px auto 20px auto;
+    }
+
+    #titulo {
+        font-size: 30px;
+        color: #FAAC19;
+        margin: 15px 10vw 30px 10vw;
+    }
+
+    section {
+        display: block;
+        margin: 10px 10vw;
+        margin-bottom: 30px;
+    }
+
+    #label1,
+    #label2 {
+        color: #06B0F0;
+        margin: 0 10px;
+        font-size: 20px;
+        font-weight: 500;
+    }
+
+    #min,
+    #max {
+        background-color: white;
+        padding: 10px 0;
+        font-size: 25px;
+        text-align: center;
+        border: none;
+        border-radius: 15px;
+        max-width: 20vw;
+    }
+
+    #botao {
+        display: block;
+        margin: 70px auto;
+        width: 40vw;
+        padding: 18px;
+        border-radius: 10px;
+        background-color: #FAAC19;
+        font-size: 20px;
+        font-weight: bold;
+    }
+
+    #resultado {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        background: rgba(0, 0, 0);
+        color: #FAAC19;
+        font-size: 150px;
+        font-weight: bolder;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 10;
+        border-color: #FAAC19;
+        border: 2px;
+    }
+
+    #close {
+        position: absolute;
+        bottom: 30px;
+        right: 30px;
+        background: none;
+        border: none;
+        color: white;
+        font-size: 50px;
+        cursor: pointer;
+    }
 }
