@@ -1,0 +1,88 @@
+* {
+    background: black;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    width: 100vw;
+}
+
+img {
+    max-height: 25vw;
+    display: block;
+    margin: 10px auto;
+}
+
+#titulo {
+    font-size: 30px;
+    color: #FAAC19;
+    margin: 0 40vw 30px 40vw;
+}
+
+section {
+    display: block;
+    margin: 10px 31vw;
+    margin-bottom: 30px;
+}
+
+#label1,
+#label2 {
+    color: #06B0F0;
+    margin: 0 20px;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+#min,
+#max {
+    background-color: white;
+    padding: 10px 0;
+    font-size: 25px;
+    text-align: center;
+    border: none;
+    border-radius: 15px;
+    max-width: 12vw;
+}
+
+button {
+    display: block;
+    margin: 10px 35vw;
+    width: 30vw;
+    padding: 18px;
+    border-radius: 10px;
+    background-color: #FAAC19;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+#resultado {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0);
+    color: #FAAC19;
+    font-size: 100px;
+    font-weight: bolder;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    border-color: #FAAC19;
+    border: 2px;
+}
+
+#close {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+}

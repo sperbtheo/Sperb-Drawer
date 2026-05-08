@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sperb Drawer</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bungee&family=Changa+One:ital@0;1&family=Oswald:wght@200..700&family=Poppins:wght@400;500;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <img id="logo" src="./logo.png">
+    <main>
+        <h1 id="titulo"> Sortear um número </h1>
+        <section>
+            <label id="label1">
+                Entre
+                <input id="min" type="number"></input>
+            </label>
+            <label id="label2">
+                E
+                <input id="max" type="number"></input>
+            </label>
+        </section>
+        <button id="botao"> Sortear </button>
+    </main>
+    <div id="resultado" style="display: none;">
+        <span id="numero"></span>
+        <button id="close">X</button>
+    </div>
+</body>
+<script src="./scripts.js"></script>
+
+</html>
